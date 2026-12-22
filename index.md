@@ -34,7 +34,7 @@ Welcome to my portfolio!
 
 **Bachelor of Convergence Management (Business Administration)**  
 Woosong University – Daejeon, South Korea  
-*March 2022 – Present*  
+*March 2022 – August 2026*  
 - Expected Graduation: August 2026  
 - [Multiple competition winner](https://www.notion.so/hoshimov/Woosong-University-Certificates-26e8571c63ed80458db5cf9f92fcd3cd)
 - Sol Green Police Volunteer 
